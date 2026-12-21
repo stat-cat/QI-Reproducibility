@@ -15,18 +15,30 @@ This dataset contains background information on each participant, including thei
 
 This dataset contains participant-level composites score. Composite scores were calculated by summing four survey items within each measure (acceptability, appropriateness, and feasibility), resulting in possible scores ranging from 4 to 20.
 
+Participant identifiers have been removed from both datasets.
+
 # Software Dependencies
+
+Analyses were performed using R version 4.5.2. Package versions and dependencies are documented in `renv.lock`.
 
 # Instructions
 
-1.  Install the renv package:
+1.  Clone or download the repository and open the R project in RStudio.
+
+2.  Install the renv package if it is not already installed:
 
     ``` R
     install.packages("renv")
     ```
 
-2.  In the Rstudio Console run:
+3.  In the Rstudio Console run:
 
     ``` R
     renv::restore()
+    ```
+    
+4.  Run the analysis script. This will generate Table 1, which summarizes participant background information and implementation outcomes.
+
+    ```r
+    source("reproduce_table1.R")
     ```
