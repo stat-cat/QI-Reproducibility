@@ -15,6 +15,7 @@
 # Output:
 #   Table 1. Participant Characteristics and Implementation Outcomes.
 
+# Load Packages ----
 library(dplyr)
 library(gtsummary)
 library(gt)
@@ -24,6 +25,7 @@ scores <- readRDS("Data/scores.rds")
 background_info <- readRDS("Data/background_info.rds")
 
 
+# Summarize Participant Characteristics ----
 background_info %>%
   dplyr::select(role.fact, starts_with("experience___"), vc_experience.fact) %>%
   tbl_summary(
@@ -33,12 +35,14 @@ background_info %>%
   remove_footnote_header() %>%
   modify_table_body(
     ~ .x %>%
+      # Add row as an overall label for programming experience questions
       add_row(
         variable = "experience_label",
         row_type = "label",
         label = "Prior Programming Experience",
         .before = 6
       ) %>%
+      # Remove rows with frequencies of 0
       filter(
         is.na(stat_0) | stat_0 != "0 (0%)"
       )
@@ -48,7 +52,7 @@ background_info %>%
     rows = var_type == "dichotomous"
   ) -> background_tbl
 
-
+# Summarize Implementation Outcomes ----
 scores %>%
   tbl_strata(
     strata = test,
@@ -71,7 +75,7 @@ scores %>%
     columns = label
   )  -> score_tbl
 
-
+# Combine Participant Characteristics and Impelmentation Outcomes ----
 tbl_stack(
     list(
       background_tbl,
@@ -89,4 +93,5 @@ tbl_stack(
     locations = cells_row_groups(groups = everything())
   ) -> table1
 
+# Display Table 1 ----
 table1

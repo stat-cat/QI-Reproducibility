@@ -13,7 +13,7 @@ This dataset contains background information on each participant, including thei
 
 ### scores
 
-This dataset contains participant-level composites score. Composite scores were calculated by summing four survey items within each measure (acceptability, appropriateness, and feasibility), resulting in possible scores ranging from 4 to 20.
+This dataset contains participant-level composites scores for acceptability, appropriateness, and feasibility. Composite scores were calculated by summing four survey items within each measure (acceptability, appropriateness, and feasibility), resulting in possible scores ranging from 4 to 20.
 
 Participant identifiers have been removed from both datasets.
 
