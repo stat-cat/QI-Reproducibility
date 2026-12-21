@@ -17,6 +17,7 @@
 
 library(dplyr)
 library(gtsummary)
+library(gt)
 
 # Load Data ----
 scores <- readRDS("Data/scores.rds")
@@ -65,18 +66,27 @@ scores %>%
   modify_table_body(
     ~ .x %>%
       mutate(label = tbl_id1_lbl) 
+  ) %>%
+  modify_indent(
+    columns = label
   )  -> score_tbl
 
 
 tbl_stack(
-  list(
-    background_tbl,
-    score_tbl  
-  ),
-  group_header = c(
-    "Background", 
-    "Acceptability, Appropriateness, and Feasibility Score, median (min, max)"
-  )
-) -> table1
+    list(
+      background_tbl,
+      score_tbl  
+    ),
+    group_header = c(
+      "Background", 
+      "Acceptability, Appropriateness, and Feasibility Score, median (min, max)"
+    )
+  ) %>%
+  modify_footnote(everything() ~ NA, abbreviation = FALSE) %>%
+  as_gt() %>%
+  tab_style(
+    style = cell_text(weight = "bold"),
+    locations = cells_row_groups(groups = everything())
+  ) -> table1
 
 table1
