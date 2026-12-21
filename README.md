@@ -1,10 +1,12 @@
 # Reproducibility Materials
 
+This repository contains the data and R code used to reproduce Table 1 (Participant Characteristics and Implementation Outcomes) from the manuscript "An Integrated Project Management and Reproducible Framework for Statistical Reporting in Clinical Trials."
+
 # Data
 
 ## Data Availability Statement
 
-The datasets and R code used to reproduce Table 1 are available in this repository. The datasets contain participant background characteristics and composite scores for acceptability, appropriateness, and feasibility. Participant identifiers and individual survey item responses were removed to protect participant confidentiality.
+Datasets contain participant background characteristics and composite scores for acceptability, appropriateness, and feasibility. Participant identifiers and individual survey item responses were removed to protect participant confidentiality.
 
 ## Analysis Datasets
 
