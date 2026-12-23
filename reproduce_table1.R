@@ -94,4 +94,4 @@ tbl_stack(
   ) -> table1
 
 # Display Table 1 ----
-table1
+print(table1)
