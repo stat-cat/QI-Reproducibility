@@ -28,7 +28,7 @@ Analyses were performed using R version 4.5.2. Package versions and dependencies
 
 # Instructions
 
-1.  Clone or download the repository and open the R project in RStudio.
+1.  Clone or download the repository and open the R project file (QI-Reproducibility.Rproj) in RStudio.
 
 2.  Install the renv package if it is not already installed:
 
