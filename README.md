@@ -10,6 +10,8 @@ Datasets contain participant background characteristics and composite scores for
 
 ## Analysis Datasets
 
+Datasets are provided in both RDS and CSV formats. The RDS files preserve R-specific data structures and are used by the reproducibility script. CSV files are provided for accessibility and use with other software.
+
 ### background_info
 
 This dataset contains background information on each participant, including their role, prior programming experience, and prior version control experience.
