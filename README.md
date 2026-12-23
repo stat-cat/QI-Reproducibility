@@ -1,6 +1,6 @@
 # Reproducibility Materials
 
-This repository contains the data and R code used to reproduce Table 1 (Participant Characteristics and Implementation Outcomes) from the manuscript "An Integrated Project Management and Reproducible Framework for Statistical Reporting in Clinical Trials."
+This repository contains the data and R code used to reproduce Table 1 (Participant Characteristics and Implementation Outcomes) from the manuscript.
 
 # Data
 
